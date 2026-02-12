@@ -1,0 +1,128 @@
+endorsements:
+  # Statewide
+  - race: "US Senate"
+    candidate: "Juliana Stratton"
+    party: D
+
+  # Congressional
+  - race: "US House IL-2"
+    district:
+      layer: congressional
+      number: 2
+    candidate: "Robert Peters"
+    party: D
+
+  - race: "US House IL-7"
+    district:
+      layer: congressional
+      number: 7
+    candidate: "Anthony Driver"
+    party: D
+
+  - race: "US House IL-9"
+    district:
+      layer: congressional
+      number: 9
+    candidate: "Daniel Biss"
+    party: D
+
+  - race: "US House IL-13"
+    district:
+      layer: congressional
+      number: 13
+    candidate: "Dylan Blaha"
+    party: D
+
+  # State Senate
+  - race: "State Senate District 9"
+    district:
+      layer: state_senate
+      number: 9
+    candidate: "Patrick Hanley"
+    party: D
+
+  # State House
+  - race: "State House District 1"
+    district:
+      layer: state_house
+      number: 1
+    candidate: "Guadalupe Rivera"
+    party: D
+
+  - race: "State House District 8"
+    district:
+      layer: state_house
+      number: 8
+    candidate: "Shantel Franklin"
+    party: D
+
+  - race: "State House District 12"
+    district:
+      layer: state_house
+      number: 12
+    candidate: "Paul Kendrick"
+    party: D
+
+  - race: "State House District 13"
+    district:
+      layer: state_house
+      number: 13
+    candidate: "James O'Brien"
+    party: D
+
+  - race: "State House District 40"
+    district:
+      layer: state_house
+      number: 40
+    candidate: "Jaime Andrade"
+    party: D
+
+  - race: "State House District 54"
+    district:
+      layer: state_house
+      number: 54
+    candidate: "Mary Beth Canty"
+    party: D
+
+  - race: "State House District 56"
+    district:
+      layer: state_house
+      number: 56
+    candidate: "Michelle Mussman"
+    party: D
+
+  - race: "State House District 67"
+    district:
+      layer: state_house
+      number: 67
+    candidate: "Maurice West"
+    party: D
+
+  # Cook County Board
+  - race: "Cook County Board District 3"
+    district:
+      layer: cook_county
+      number: 3
+    candidate: "Bill Lowry"
+    party: D
+
+  - race: "Cook County Board District 8"
+    district:
+      layer: cook_county
+      number: 8
+    candidate: "Nicholas Cade"
+    party: D
+
+  - race: "Cook County Board District 10"
+    district:
+      layer: cook_county
+      number: 10
+    candidate: "Drake Warren"
+    party: D
+
+  - race: "Cook County Board District 12"
+    district:
+      layer: cook_county
+      number: 12
+    candidate: "Isaiah White"
+    party: D
